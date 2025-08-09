@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+venv_stable/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data
+data/*.csv
+data/*.json
+data/*.pkl
+
+# IDE files
+.idea/
+.vscode/
