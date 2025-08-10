@@ -1,5 +1,5 @@
 # Virtual environment
-venv/
+venv11/
 venv_stable/
 .env/
 
@@ -8,6 +8,7 @@ __pycache__/
 *.pyc
 
 # Data
+data
 data/*.csv
 data/*.json
 data/*.pkl
